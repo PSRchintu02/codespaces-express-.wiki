@@ -1,0 +1,82 @@
+
+Constructor overloading is a concept of having more than one constructor with different parameters list, in such a way so that each constructor performs a different task. For e.g. Vector
+
+Constructor overloading is a concept of having more than one constructor with different parameters list, in such a way so that each constructor performs a different task. For e.g. Vector class has 4 types of constructors. If you do not want to specify the initial capacity and capacity increment then you can simply use default constructor of like this Vector v = new Vector(); however if you need to specify the capacity and increment then you call the parameterized constructor of Vector class with two int arguments like this: Vector v= new Vector(10, 5); 
+
+class JavaExample
+{
+  public static void main(String args[])
+  {
+    //creating string using string literal
+    String s1 = "Neutral Network";
+    String s2 = "Neutral Network";
+
+    //creating strings using new keyword
+    String s3 = new String("Neutal Network");
+    String s4 = new String("Neutal Network");
+
+    if(s1 == s2){
+      System.out.println("String s1 and s2 are equal");
+    }else{
+      System.out.println("String s1 and s2 are NOT equal");
+    }
+
+    if(s3 == s4){
+      System.out.println("String s3 and s4 are equal");
+    }else{
+      System.out.println("String s3 apublic class JavaExample{
+  public static void main(String args[]){
+    String str = "Beginnersbook";
+
+    //declaring a char array
+    char arrCh[]={'h','e','l','l','o'};
+
+    //converting char array arrCh[] to string str2
+    String str2 = new String(arrCh);
+
+    //creating another java string str3 by using new keyword
+    String str3 = new String("Java String Example");
+
+    //Displaying all the three strings
+    System.out.println(str);
+    System.out.println(str2);
+    System.out.println(str3);
+  }
+}nd s4 are NOT equal");
+    }
+
+  }
+}
+
+
+OUTPUT;
+ 
+String s1 and s2 are equal
+String s3 and s4 are not equal 
+
+
+A SAMPLE STRING  NETWORK ISSUE
+
+public class JavaExample{
+  public static void main(String args[]){
+    String str = "Beginnersbook";
+
+    //declaring a char array
+    char arrCh[]={'h','e','l','l','o'};
+
+    //converting char array arrCh[] to string str2
+    String str2 = new String(arrCh);
+
+    //creating another java string str3 by using new keyword
+    String str3 = new String("Java String Example");
+
+    //Displaying all the three strings
+    System.out.println(str);
+    System.out.println(str2);
+    System.out.println(str3);
+  }
+}
+
+
+
+
